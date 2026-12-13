@@ -13,7 +13,7 @@ Trang web sử dụng hàm  `unserialize` mà hàm này có lỗ hỏng nổi ti
 
 <img width="327" height="22" alt="image" src="https://github.com/user-attachments/assets/5acddb47-a19a-44a2-a2f3-71749aedbd8f" />
 
-Với class **Wish** có `name` là `admin` và `wish` là `president`, hàm `serialize` sẽ tạo ra chuỗi có format là `data:length:name` như sau
+Với class **Wish** có `name` là **admin** và `wish` là **president**, hàm `serialize` sẽ tạo ra chuỗi có format là `data:length:name` như sau
 
 <img width="1447" height="395" alt="image" src="https://github.com/user-attachments/assets/2a83a98f-8051-464f-bfa4-8ab18bf7a9e5" />
 
