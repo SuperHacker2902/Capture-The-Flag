@@ -1,5 +1,5 @@
 # Slopped Wishing Well Revenged
-| Competition | WannaGame Freshman2026 |
+| Competition | WannaGame Freshman 2026 |
 |:-:|:-:|
 | Category | Web Exploitation |
 | Vulnerability | PHP Object Injection |
