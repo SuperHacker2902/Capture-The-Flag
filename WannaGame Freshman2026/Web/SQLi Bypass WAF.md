@@ -3,6 +3,7 @@
 <img width="1897" height="907" alt="image" src="https://github.com/user-attachments/assets/b86b9dcf-bd5e-4c23-8689-2260ad5552f0" />
 
 **1. Hướng tiếp cận:**
+
 Đọc tên bài là **SQLi Bypass WAF** thì có thể suy nghĩ đến **SQL Injection**
 Kiểm thử bằng việc nhập `'` vào ô tìm kiếm thì thấy xuất hiện lỗi cú pháp
 
@@ -11,6 +12,7 @@ Kiểm thử bằng việc nhập `'` vào ô tìm kiếm thì thấy xuất hi�
 ⟹ Trang web có lỗ hỏng **SQL Injection**
 
 **2. Khai thác lỗ hỏng:**
+
 Giải nén file `sqli_bypass_waf.tar` bằng lệnh `tar -xvf sqli_bypass_waf.tar` để xem code trang web
 Truy cập vào file `app.py` thì thấy flag nằm trong table `users`
 
