@@ -26,6 +26,11 @@ Link: https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Server%20S
 
 <img width="1342" height="250" alt="image" src="https://github.com/user-attachments/assets/b9cbc0e0-76be-49ab-9a6a-58747ea3de75" />
 
+- Tạo thử đường link **Gopher** chạy lệnh `info`
+
+<img width="1452" height="733" alt="image" src="https://github.com/user-attachments/assets/f717b34b-5e0b-4db5-b064-850a4f69d84f" />
+
+
 - Đọc file `init.py` thì thấy web có sử dụng hàm `hset` với flag
 
 <img width="663" height="202" alt="image" src="https://github.com/user-attachments/assets/78d93a50-5394-40e2-9240-f45cb2c7777e" />
