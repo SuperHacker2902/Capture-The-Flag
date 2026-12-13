@@ -1,4 +1,7 @@
 # SQLi Bypass WAF
+
+<img width="1897" height="907" alt="image" src="https://github.com/user-attachments/assets/b86b9dcf-bd5e-4c23-8689-2260ad5552f0" />
+
 **1. Hướng tiếp cận:**
 - Đọc tên bài là **SQLi Bypass WAF** thì có thể suy nghĩ đến **SQL Injection**
 - Kiểm thử bằng việc nhập `'` vào ô tìm kiếm thì thấy xuất hiện lỗi cú pháp
