@@ -16,8 +16,10 @@ Kiểm tra file `app.py` thì thấy trang web sử dụng thư viện `redis`
 <img width="1618" height="522" alt="image" src="https://github.com/user-attachments/assets/29f5478c-97c9-4fc2-8187-ed0c53d02726" />
 
 
-Nhập lệnh `info` để xem thông tin và trạng thái hoạt động của **Redis Server**
-
+Để xem thông tin và trạng thái hoạt động của **Redis Server**, nhập lệnh
+```
+info
+```
 <img width="1615" height="845" alt="image" src="https://github.com/user-attachments/assets/471619e4-7062-4d84-a474-498a65550cc4" />
 
 Đọc cheatsheet của **PayloadsAllTheThings** thì thấy có thể khai thác lỗ hỏng **SSRF** trên **Redis** bằng phương thức Gopher
