@@ -15,7 +15,8 @@ Trang web sử dụng hàm  `unserialize` mà hàm này có lỗ hỏng nổi ti
 
 Với class **Wish** có `name` là **admin** và `wish` là **president**, hàm `serialize` sẽ tạo ra chuỗi có format là `data:length:name` như sau
 
-<img width="1447" height="395" alt="image" src="https://github.com/user-attachments/assets/2a83a98f-8051-464f-bfa4-8ab18bf7a9e5" />
+<img width="1630" height="346" alt="image" src="https://github.com/user-attachments/assets/d75a99fe-1cdb-4b2b-a9b6-d0920e56f9f1" />
+
 
 Mỗi khi `name` hoặc `wish` của class **Wish** chứa `devobass`, nó sẽ bị thay thế bởi `idontlikethis`
 
