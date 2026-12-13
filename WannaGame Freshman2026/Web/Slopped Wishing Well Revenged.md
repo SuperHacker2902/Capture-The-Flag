@@ -1,4 +1,8 @@
 # Slopped Wishing Well Revenged
+| Competition | WannaGame Freshman2026 |
+|:-:|:-:|
+| Category | Web Exploitation |
+| Vulnerability | PHP Object Injection |
 ## Solution
 
 Source code của web có class **SixSeven** có thể chạy command nên cần khai thác class này
