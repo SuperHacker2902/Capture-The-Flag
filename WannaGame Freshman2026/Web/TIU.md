@@ -61,4 +61,6 @@ gopher://localtest.me:6379/_hgetall%20flags
 <img width="1463" height="311" alt="image" src="https://github.com/user-attachments/assets/b802df4d-71af-400c-8d3a-89783dba273e" />
 
 ## Flag
+```
 W1{n1c3_7rY_d1ddy}
+```
