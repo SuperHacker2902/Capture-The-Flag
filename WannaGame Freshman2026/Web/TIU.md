@@ -26,6 +26,11 @@ Link: https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Server%20S
 
 <img width="1342" height="250" alt="image" src="https://github.com/user-attachments/assets/b9cbc0e0-76be-49ab-9a6a-58747ea3de75" />
 
+- Đọc cheatsheet của **Payload Playground** thì thấy có thể thay thế `localhost` bằng `localtest.me`
+
+<img width="1255" height="577" alt="image" src="https://github.com/user-attachments/assets/ec0a45df-cd5d-4ba6-a74b-2b4c58b81ad6" />
+
+
 - Tạo thử đường link **Gopher** chạy lệnh `info`
 
 <img width="1452" height="733" alt="image" src="https://github.com/user-attachments/assets/f717b34b-5e0b-4db5-b064-850a4f69d84f" />
@@ -42,11 +47,6 @@ Link: https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Server%20S
 - Trang web chặn `localhost` và các **hostname** tương tự với biến `url`
 
 <img width="1230" height="22" alt="image" src="https://github.com/user-attachments/assets/e9e480ef-611f-42fc-a09f-56b323ecf0c9" />
-
-  
-- Đọc cheatsheet của **Payload Playground** thì thấy có thể thay thế `localhost` bằng `localtest.me`
-
-<img width="1255" height="577" alt="image" src="https://github.com/user-attachments/assets/ec0a45df-cd5d-4ba6-a74b-2b4c58b81ad6" />
 
 - Port mặc định của **Redis** là 6379
 
