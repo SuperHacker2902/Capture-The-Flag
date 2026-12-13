@@ -1,4 +1,8 @@
 # TIU
+| Competition| WannaGame Freshman 2026 |
+|:-:|:-:|
+| Category | Web Exploitation |
+| Vulnerability | Server Side Request Forgery |
 ## Solution
 Kiểm tra từng đường link trong source code của web thì phát hiện URL của tấm hình có sử dụng biến `url`  để chèn địa chỉ
 
