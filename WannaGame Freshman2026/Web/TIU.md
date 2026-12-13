@@ -21,6 +21,7 @@
 <img width="1615" height="845" alt="image" src="https://github.com/user-attachments/assets/471619e4-7062-4d84-a474-498a65550cc4" />
 
 - Đọc cheatsheet của **PayloadsAllTheThings** thì thấy có thể khai thác lỗ hỏng **SSRF** trên **Redis** bằng phương thức Gopher
+
 Link: https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Server%20Side%20Request%20Forgery/SSRF-Advanced-Exploitation.md
 
 <img width="1342" height="250" alt="image" src="https://github.com/user-attachments/assets/b9cbc0e0-76be-49ab-9a6a-58747ea3de75" />
