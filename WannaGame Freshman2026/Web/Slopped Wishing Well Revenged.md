@@ -17,7 +17,7 @@ Mỗi khi `name` hoặc `wish` của class **Wish** chứa `devobass`, nó sẽ 
 
 <img width="716" height="547" alt="image" src="https://github.com/user-attachments/assets/5ed23732-07e8-41ed-8874-9e5324e56018" />
 
-Code chỉ thay thế chuỗi đã bị **serialize** những `devobass` có độ dài là 8, `idontlikethis` có độ dài là 13
+Code chỉ thay thế chuỗi đã bị **serialize** nhưng `devobass` có độ dài là 8, `idontlikethis` có độ dài là 13
 
 ⟹ Có thể khai thác bằng cách nhập `devobass` nhiều nhất sao cho có thể chèn class **SixSeven** vào phần bị tràn để chạy command
 
