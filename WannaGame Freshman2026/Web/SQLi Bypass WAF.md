@@ -1,6 +1,7 @@
 # SQLi Bypass WAF
+| Competition| 
+|:-:|:-:| WannaGame Freshman2026 |
 | Category | Web Exploitation |
-|:-:|:-:|
 | Vulnerability | SQL Injection |
 ## Solution
 Đọc tên bài là **SQLi Bypass WAF** thì có thể suy nghĩ đến **SQL Injection**
