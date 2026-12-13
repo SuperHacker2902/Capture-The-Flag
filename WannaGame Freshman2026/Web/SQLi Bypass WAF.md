@@ -1,5 +1,5 @@
 # SQLi Bypass WAF
-
+## Solution
 Đọc tên bài là **SQLi Bypass WAF** thì có thể suy nghĩ đến **SQL Injection**
 Kiểm thử bằng việc nhập `'` vào ô tìm kiếm thì thấy xuất hiện lỗi cú pháp
 
