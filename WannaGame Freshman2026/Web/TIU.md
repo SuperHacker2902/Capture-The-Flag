@@ -33,7 +33,11 @@ Link: https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Server%20S
 
 <img width="883" height="582" alt="image" src="https://github.com/user-attachments/assets/e968bb64-9e08-4a1e-af89-b6d497711311" />
 
-- Trong lúc tạo đường link để thêm vào biến `url` thì thấy trang web chặn `localhost` và các **hostname** tương tự
+- Trang web chặn `localhost` và các **hostname** tương tự với biến `url`
+
+<img width="1230" height="22" alt="image" src="https://github.com/user-attachments/assets/e9e480ef-611f-42fc-a09f-56b323ecf0c9" />
+
+  
 - Đọc cheatsheet của **Payload Playground** thì thấy có thể thay thế `localhost` bằng `localtest.me`
 
 <img width="1255" height="577" alt="image" src="https://github.com/user-attachments/assets/ec0a45df-cd5d-4ba6-a74b-2b4c58b81ad6" />
