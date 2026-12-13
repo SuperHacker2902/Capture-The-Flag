@@ -6,6 +6,7 @@ Kiểm thử bằng việc nhập `'` vào ô tìm kiếm thì thấy xuất hi�
 <img width="1103" height="298" alt="image" src="https://github.com/user-attachments/assets/75c1628a-d603-423a-8fce-f34cf03ac93a" />
 
 ⟹ Trang web có lỗ hỏng **SQL Injection**
+
 Giải nén file `sqli_bypass_waf.tar` bằng lệnh `tar -xvf sqli_bypass_waf.tar` để xem code trang web
 Truy cập vào file `app.py` thì thấy flag nằm trong table `users`
 
