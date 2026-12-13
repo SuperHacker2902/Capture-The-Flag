@@ -77,5 +77,6 @@ Vậy ta tạo payload:
 <img width="736" height="552" alt="image" src="https://github.com/user-attachments/assets/07612e43-c7b3-46ec-a00b-f4bb1aa796d3" />
 
 ## Flag
-
+```
 W1{hacked_by_devobass_ahrial_bi_lo_flag_sieu_oc_cho}
+```
