@@ -49,7 +49,10 @@ Port mặc định của **Redis** là 6379
 <img width="642" height="23" alt="image" src="https://github.com/user-attachments/assets/a7e09aba-885e-4cce-905b-7c2f9eb8e90a" />
 
   
-Tạo đường link **Gopher**: `gopher://localtest.me:6379/_hgetall%20flags` (Sau khi dán vào link phải chuyển dấu `%` thành `%25` theo **URL Encoding**)
+Tạo đường link **Gopher** (Sau khi dán vào link phải chuyển dấu `%` thành `%25` theo **URL Encoding**)
+```
+gopher://localtest.me:6379/_hgetall%20flags
+``` 
 
 <img width="1463" height="311" alt="image" src="https://github.com/user-attachments/assets/b802df4d-71af-400c-8d3a-89783dba273e" />
 
