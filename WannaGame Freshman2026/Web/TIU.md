@@ -1,7 +1,5 @@
 # TIU
 
-<img width="1897" height="902" alt="image" src="https://github.com/user-attachments/assets/883dbce1-037e-4686-b74a-4807217485f1" />
-
 Kiểm tra từng đường link trong source code của web thì phát hiện URL của tấm hình có sử dụng biến `url`  để chèn địa chỉ
 
 <img width="1581" height="782" alt="image" src="https://github.com/user-attachments/assets/469c83c7-700c-424f-86dd-d61b82b47f64" />
