@@ -47,4 +47,6 @@ Thử thay cột flag với từng cột trong payload để kiểm tra cột n�
 <img width="1123" height="366" alt="image" src="https://github.com/user-attachments/assets/2268b262-248a-4169-b311-1df61565db11" />
 
 ## Flag
+```
 W1{i_miss_kaori}
+```
