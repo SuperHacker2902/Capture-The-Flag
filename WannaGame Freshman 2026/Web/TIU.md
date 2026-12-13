@@ -11,6 +11,7 @@ Kiểm tra từng đường link trong source code của web thì phát hiện U
 ⟹ Liên tưởng đến lỗ hỏng **SSRF**
 
 Kiểm tra file `app.py` thì thấy trang web sử dụng thư viện `redis`
+
 Để chạy lệnh **Redis**, mở **Docker** và nhập lệnh
 ```
 redis-cli
