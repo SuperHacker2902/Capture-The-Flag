@@ -1,6 +1,6 @@
 # SQLi Bypass WAF
-| Competition| 
-|:-:|:-:| WannaGame Freshman2026 |
+| Competition| WannaGame Freshman2026 |
+|:-:|:-:|
 | Category | Web Exploitation |
 | Vulnerability | SQL Injection |
 ## Solution
