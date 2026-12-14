@@ -11,7 +11,7 @@ Kiểm thử bằng việc nhập `'` vào ô tìm kiếm thì thấy xuất hi�
 ⟹ Trang web có lỗ hỏng **SQL Injection**
 
 Giải nén file `sqli_bypass_waf.tar` bằng lệnh
-```linux
+```
 tar -xvf sqli_bypass_waf.tar
 ```
 
