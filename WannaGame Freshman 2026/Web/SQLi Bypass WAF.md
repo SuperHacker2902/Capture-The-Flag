@@ -16,7 +16,7 @@ tar -xvf sqli_bypass_waf.tar
 ```
 
 Truy cập vào file `app.py` thì thấy flag nằm trong table `users`
-```sql
+```python
 cur.execute("""
     CREATE TABLE users (
         id INTEGER PRIMARY KEY,
