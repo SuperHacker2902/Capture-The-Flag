@@ -8,7 +8,8 @@
 
 Kiểm thử bằng việc nhập `'` vào ô tìm kiếm thì thấy xuất hiện lỗi cú pháp
 
-<img width="1103" height="298" alt="image" src="https://github.com/user-attachments/assets/75c1628a-d603-423a-8fce-f34cf03ac93a" />
+<img width="927" height="272" alt="image" src="https://github.com/user-attachments/assets/87cd82e7-a2a7-4334-aa57-42bd4a358c81" />
+
 
 ⟹ Trang web có lỗ hỏng **SQL Injection**
 
@@ -19,12 +20,13 @@ tar -xvf sqli_bypass_waf.tar
 
 Truy cập vào file `app.py` thì thấy flag nằm trong table `users`
 
-<img width="310" height="187" alt="image" src="https://github.com/user-attachments/assets/661d41df-4e3a-4b3f-89de-6f02cbbe7424" />
+<img width="315" height="182" alt="image" src="https://github.com/user-attachments/assets/86ebcf9f-87cc-494c-8ced-9f3cf979623b" />
 
 
 Ta thấy ô tìm kiếm chặn phím **space** nên có thể thay thế bằng phím **tab** vì không chặn `\t`
-
-  <img width="425" height="45" alt="image" src="https://github.com/user-attachments/assets/4055e23e-0f04-404a-bac7-cb864333dffc" />
+```python
+BLOCKED_WS = [" ", "\n", "\r", "\f", "\v"]
+```
   
 Sử dụng payload sau với số lượng giá trị `null` tăng dần để kiểm tra số lượng cột của câu truy vấn gốc vì `null` có thể sử dụng cho mọi kiểu dữ liệu
 
@@ -44,7 +46,7 @@ Thử thay cột flag với từng cột trong payload để kiểm tra cột n�
 '	union	select	null,null,null,flag	from	users--
 ```
 
-<img width="1123" height="366" alt="image" src="https://github.com/user-attachments/assets/2268b262-248a-4169-b311-1df61565db11" />
+<img width="965" height="362" alt="image" src="https://github.com/user-attachments/assets/a30bbffa-f69a-4ebc-87bb-260cf018f728" />
 
 ## Flag
 ```
