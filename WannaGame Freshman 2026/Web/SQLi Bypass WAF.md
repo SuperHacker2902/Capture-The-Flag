@@ -19,10 +19,16 @@ tar -xvf sqli_bypass_waf.tar
 ```
 
 Truy cập vào file `app.py` thì thấy flag nằm trong table `users`
-
-<img width="315" height="182" alt="image" src="https://github.com/user-attachments/assets/86ebcf9f-87cc-494c-8ced-9f3cf979623b" />
-
-
+```php
+cur.execute("""
+    CREATE TABLE users (
+        id INTEGER PRIMARY KEY,
+        username TEXT,
+        password TEXT,
+        flag TEXT
+    )
+""")
+```
 Ta thấy ô tìm kiếm chặn phím **space** nên có thể thay thế bằng phím **tab** vì không chặn `\t`
 ```python
 BLOCKED_WS = [" ", "\n", "\r", "\f", "\v"]
