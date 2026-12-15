@@ -12,7 +12,7 @@ Kiểm tra thử **Student Records** có link `http://45.122.249.68:10317/schale
 
 <img width="1483" height="763" alt="image" src="assets/img2.png" />
 
-Kiểm thử link của từng tấm hình thì thấy có tấm hình chèn đường dẫn vào biến `name`
+Kiểm thử link của từng tấm hình thì thấy có tấm hình chèn đường dẫn vào tham số `name`
 
 <img width="1547" height="898" alt="image" src="assets/img3.png" />
 
