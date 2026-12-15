@@ -25,7 +25,7 @@ info
 ```
 <img width="1615" height="845" alt="image" src="assets/img3.png" />
 
-Đọc cheatsheet của **[PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Server%20Side%20Request%20Forgery/SSRF-Advanced-Exploitation.md** thì thấy có thể khai thác lỗ hỏng **SSRF** trên **Redis** bằng phương thức Gopher
+Đọc cheatsheet của **[PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Server%20Side%20Request%20Forgery/SSRF-Advanced-Exploitation.md)** thì thấy có thể khai thác lỗ hỏng **SSRF** trên **Redis** bằng phương thức Gopher
 
 Trang web chặn `localhost` và các **hostname** tương tự với biến `url`
 ```python
